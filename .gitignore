@@ -1,0 +1,9 @@
+.venv/
+models/
+client.json
+models.json
+validation/
+__pycache__/
+vendor/
+*.log
+.venv-*/
